@@ -10,8 +10,11 @@ import { byRole } from 'testing-library-selector';
 
 import {
   LOG_EVENT_OBJECTS,
+  REQUEST_ACTIONS,
 } from '../constants';
-import { CirculationLogEventActions } from './CirculationLogEventActions';
+import {
+  CirculationLogEventActions,
+} from './CirculationLogEventActions';
 
 const mockHasPerm = jest.fn();
 
@@ -20,12 +23,13 @@ jest.mock('@folio/stripes/core', () => ({
   useStripes: () => ({ hasPerm: mockHasPerm }),
 }));
 
-const renderAndOpenTheActionsMenu = ({ objectType, items, referenceIds } = {}) => {
+const renderAndOpenTheActionsMenu = ({ objectType, items, referenceIds, actionType } = {}) => {
   render(
     <CirculationLogEventActions
       items={items}
       referenceIds={referenceIds}
       objectType={objectType}
+      actionType={actionType}
     />,
     { wrapper: MemoryRouter },
   );
@@ -148,6 +152,15 @@ describe('Event Actions', () => {
       mockHasPerm.mockReturnValue(false);
 
       renderAndOpenTheActionsMenu(props);
+
+      expect(menuItem.query()).not.toBeInTheDocument();
+    });
+
+    it('is not shown when the request is anonymized', async () => {
+      renderAndOpenTheActionsMenu({
+        ...props,
+        actionType: REQUEST_ACTIONS.ANONYMIZED_REQUEST,
+      });
 
       expect(menuItem.query()).not.toBeInTheDocument();
     });
