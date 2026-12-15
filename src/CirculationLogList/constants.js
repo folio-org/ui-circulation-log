@@ -23,23 +23,23 @@ export const LOG_EVENT_OBJECTS = {
 };
 
 export const LOAN_ACTIONS = {
+  AGE_OF_LOST: 'Age to lost',
+  ANONYMIZE: 'Anonymize',
   CHANGED_DUE_DATE: 'Changed due date',
-  PATRON_INFO: 'Patron info added',
-  STAFF_INFO: 'Staff info added',
+  CHECKED_IN: 'Checked in',
   CHECKED_OUT: 'Checked out',
   CHECKED_OUT_OVERRIDE: 'Checked out through override',
-  CHECKED_IN: 'Checked in',
-  ANONYMIZE: 'Anonymize',
   CLAIMED_RETURNED: 'Claimed returned',
   CLOSED_LOAN: 'Closed loan',
   DECLARED_LOAST: 'Declared lost',
+  HELD_FOR_USE_AT_LOCATION: 'Held for use at location',
   MISSED: 'Marked as missing',
+  PATRON_INFO: 'Patron info added',
+  PICKED_UP_FOR_USE_AT_LOCATION: 'Picked up for use at location',
   RECALL_REQUEST: 'Recall requested',
   RENEWED: 'Renewed',
   RENEW_OVERRIDE: 'Renewed through override',
-  AGE_OF_LOST: 'Age to lost',
-  PICKED_UP_FOR_USE_AT_LOCATION: 'Picked up for use at location',
-  HELD_FOR_USE_AT_LOCATION: 'Held for use at location',
+  STAFF_INFO: 'Staff info added',
 };
 
 export const NOTICE_ACTIONS = {
@@ -49,6 +49,7 @@ export const NOTICE_ACTIONS = {
 
 export const FEE_ACTIONS = {
   BILLED: 'Billed',
+  CANCELLED_AS_ERROR: 'Cancelled as error',
   CREDITED_FULLY: 'Credited fully',
   PAID_FULLY: 'Paid fully',
   PAID_PARTIALLY: 'Paid partially',
@@ -59,15 +60,14 @@ export const FEE_ACTIONS = {
   TRANSFERED_PARTIALLY: 'Transferred partially',
   WAIVED_FULLY: 'Waived fully',
   WAIVED_PARTIALLY: 'Waived partially',
-  CANCELLED_AS_ERROR: 'Cancelled as error',
 };
 
 export const REQUEST_ACTIONS = {
   CANCELLED: 'Cancelled',
   CREATED: 'Created',
-  PICKUP_EXPIRED: 'Pickup expired',
   EXPIRED: 'Expired',
   MOVED: 'Moved',
+  PICKUP_EXPIRED: 'Pickup expired',
   QUEUE_POSIION_REORDERED: 'Queue position reordered',
 };
 
