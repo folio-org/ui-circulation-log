@@ -25,6 +25,7 @@ export const LOG_EVENT_OBJECTS = {
 export const LOAN_ACTIONS = {
   AGE_OF_LOST: 'Age to lost',
   ANONYMIZE: 'Anonymize',
+  AUTOMATIC_RENEWAL_FAILED: 'Automatic renewal failed',
   CHANGED_DUE_DATE: 'Changed due date',
   CHECKED_IN: 'Checked in',
   CHECKED_OUT: 'Checked out',
